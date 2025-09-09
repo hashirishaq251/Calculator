@@ -1,0 +1,15 @@
+.keypad{
+    justify-content: center;
+    align-items: center;
+}
+.bstyle{
+  
+    font-size: 200%;
+}
+ body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f2f2f2;}
