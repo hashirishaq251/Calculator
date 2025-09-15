@@ -1,15 +1,71 @@
-.keypad{
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
     justify-content: center;
     align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #141e30, #243b55);
 }
-.bstyle{
-  
-    font-size: 200%;
+
+
+.keypad {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    text-align: center;
 }
- body {
-      font-family: Arial, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      background: #f2f2f2;}
+#result {
+    width: 100%;
+    height: 60px;
+    margin-bottom: 15px;
+    padding: 10px;
+    font-size: 24px;
+    border-radius: 10px;
+    border: none;
+    text-align: right;
+    background: #0f172a;
+    color: #ffffff;
+    box-shadow: inset 2px 2px 5px rgba(0,0,0,0.4);
+}
+.bstyle {
+    width: 70px;
+    height: 70px;
+    margin: 6px;
+    font-size: 22px;
+    border: none;
+    border-radius: 12px;
+    background: #334155;
+    color: #f8fafc;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+}
+.bstyle:hover {
+    background: #475569;
+}
+
+.bstyle:active {
+    transform: scale(0.95);
+    background: #64748b;
+}
+
+.bstyle:nth-last-child(2) { 
+    background: #ef4444;
+}
+.bstyle:nth-last-child(2):hover {
+    background: #dc2626;
+}
+
+.bstyle:last-child {
+    background: #facc15;
+    color: #000;
+}
+.bstyle:last-child:hover {
+    background: #eab308;
+}
